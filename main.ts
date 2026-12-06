@@ -8,8 +8,11 @@ import { join } from "node:path";
 const MAX_CHARS = 140;
 const TARGET_CHARS = 125;
 
+// Pass 2: the gas-station scene wins on criteria 2-4 (photographable, a
+// price, chaos traced to prices and credit); "with" reads cleaner than
+// "under", so the sign lands as the punchline in one hearing.
 const DRAFTS: string[] = [
-  "Sept 2027: an Ohio gas station prices regular at $9.99 a gallon, under a hand-written sign: 'Ask about financing.'",
+  "Sept 2027: an Ohio gas station prices regular at $9.99 a gallon, with a hand-written sign: 'Ask about financing.'",
   "March 2027: the bank's app shows a 3-hour queue to withdraw $200, and the queue is full of the bank's own AI agents.",
   "By June 2027 a dozen eggs costs $14, and the Fed chair is photographed checking the price twice.",
   "2027: mortgage rates hit 11%, and the hottest listing in Phoenix is a Costco parking spot with good Wi-Fi.",
